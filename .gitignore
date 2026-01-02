@@ -1,0 +1,17 @@
+# root deps
+node_modules/
+
+# env files anywhere
+.env
+.env.local
+
+# Next.js
+.next/
+out/
+
+# builds
+dist/
+build/
+
+# misc
+.DS_Store
